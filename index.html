@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Tu Nombre">
+    <meta name="description" content="Sitio web de ejemplo para práctica supervisada, incluye misión, visión, productos y registro.">
+    <meta name="keywords" content="HTML, CSS, Computación, Registro, Productos, Emprendimiento">
+
+    <title>Mi Emprendimiento</title>
+
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #090b0d;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            padding: 20px;
+        }
+
+        .contenedor {
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .productos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .producto {
+            border: 1px solid #ccc;
+            padding: 15px;
+            text-align: center;
+            border-radius: 5px;
+            background: #f9f9f9;
+        }
+
+        form {
+            background: #f1f1f1;
+            padding: 20px;
+            border-radius: 8px;
+            max-width: 500px;
+            margin: auto;
+        }
+
+        form input, form select, form textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        form label {
+            font-weight: bold;
+        }
+
+        form input[type="radio"] {
+            width: auto;
+            margin-right: 5px;
+        }
+
+        form input[type="submit"] {
+            background: #090b0d;
+            color: white;
+            cursor: pointer;
+        }
+
+        form input[type="submit"]:hover {
+            background: #0055a5;
+        }
+
+        footer {
+            background: #090b0d;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+
+        @media (max-width: 600px) {
+            nav {
+                display: flex;
+                flex-direction: column;
+            }
+            nav a {
+                margin: 5px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+
+    <header>
+        <h1>Mi Emprendimiento</h1>
+        <nav>
+            <a href="#vision">Visión y Misión</a>
+            <a href="#productos">Productos</a>
+            <a href="#registro">Registro</a>
+        </nav>
+    </header>
+
+
+    <section id="vision" class="contenedor">
+        <h2>Visión</h2>
+        <p>Llevamos nuestro flow a otro nivel, es decir que cuando una persona te vea y que no te lo bien que te vistes,<br>
+        esa es nuestra vision que tu notes lo bien que te ara quedar esa prenda y que todos la quieran.</p>
+        
+        <h2>Misión</h2>
+        <p>Es dejar huella en el mundo para que notes quienes somos y como te haremos subir el ego con nustras prenda<br>
+        pero por ello que queremos lansar nuestra tienda en todos los rincones del mundo para que tenga un lugar cerca para comprar.</p>
+    </section>
+
+
+    <section id="productos" class="contenedor">
+        <h2>Nuestros Productos</h2>
+        <div class="productos">
+            <div class="producto">
+                <img src="img/1.jpeg">
+                <h3>Parches.</h3>
+                <p>Producto 1</p>
+                <p><strong>Q500.00</strong></p>
+            </div>
+            <div class="producto">
+                <img src="img/2.jpeg">
+                <h3>Campus.</h3>
+                <p>Producto 2</p>
+                <p><strong>Q350.00</strong></p>
+            </div>
+            <div class="producto">
+                <img src="img/3.jpeg">
+                <h3>Pink.</h3>
+                <p>Producto 3</p>
+                <p><strong>Q250.00</strong></p>
+            </div>
+        </div>
+    <section id="productos" class="contenedor">
+        <div class="productos">
+            <div class="producto">
+                <img src="img/4.jpeg">
+                <h3>Negrita.</h3>
+                <p>Producto 4</p>
+                <p><strong>Q400.00</strong></p>
+            </div>
+            <div class="producto">
+                <img src="img/5.jpeg">
+                <h3>A's FYSTY.</h3>
+                <p>Producto 5</p>
+                <p><strong>Q200.00</strong></p>
+            </div>
+            <div class="producto">
+                <img src="img/6.jpeg">
+                <h3>Roja.</h3>
+                <p>Producto 6</p>
+                <p><strong>Q400.00</strong></p>
+            </div>
+            </div>
+                <section id="productos" class="contenedor">
+        <div class="productos">
+            <div class="producto">
+                <img src="img/7.jpeg">
+                <h3>Freedom.</h3>
+                <p>Producto 7</p>
+                <p><strong>Q300.00</strong></p>
+            </div>
+            <div class="producto">
+                <img src="img/8.jpeg">
+                <h3>Green Blanck.</h3>
+                <p>Producto 8</p>
+                <p><strong>Q450.00</strong></p>
+            </div>
+            <div class="producto">
+                <img src="img/9.jpeg">
+                <h3>Sky Blue.</h3>
+                <p>producto 9</p>
+                <p><strong>Q600.00</strong></p>
+            </div>
+    </section>
+
+
+    <section id="registro" class="contenedor">
+        <h2>Formulario de Registro</h2>
+        <form action="https://formspree.io/f/xovlgneo" method="POST">
+            
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Ingresa tu nombre" required>
+
+            <label for="apellido">Apellido:</label>
+            <input type="text" id="apellido" name="apellido" placeholder="Ingresa tu apellido" required>
+
+            <label for="direccion">Dirección:</label>
+            <input type="text" id="direccion" name="direccion" placeholder="Ingresa tu dirección">
+
+            <label>Sexo:</label><br>
+            <input type="radio" id="sexo_m" name="sexo" value="Masculino"> <label for="sexo_m">Masculino</label>
+            <input type="radio" id="sexo_f" name="sexo" value="Femenino"> <label for="sexo_f">Femenino</label>
+            <input type="radio" id="sexo_o" name="sexo" value="Otro"> <label for="sexo_o">Otro</label>
+            <br><br>
+
+            <label for="edad">Edad:</label>
+            <input type="number" id="edad" name="edad" min="1" max="100" placeholder="Ejemplo: 20">
+
+            <label for="fecha">Fecha de Nacimiento:</label>
+            <input type="date" id="fecha" name="fecha">
+
+            <label for="email">Correo electrónico:</label>
+            <input type="email" id="email" name="email" placeholder="correo@ejemplo.com" required>
+
+            <label for="otros">Otros:</label>
+            <textarea id="otros" name="otros" rows="3" placeholder="Comentarios adicionales..."></textarea>
+
+
+            <input type="hidden" name="_next" value="gracias.html">
+            <input type="hidden" name="_subject" value="Nuevo registro - Mi Emprendimiento">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_autoresponse" value="¡Gracias por registrarte! Hemos recibido tu información.">
+
+            <input type="submit" value="Registrar">
+        </form>
+    </section>
+
+
+    <footer>
+        <p>&copy; 2025 Mi Emprendimiento | Todos los derechos reservados</p>
+    </footer>
+
+</body>
+</html>
